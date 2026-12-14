@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "dev.donutstream.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["DebugHudMixin", "InGameHudMixin", "TextVisitFactoryMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
